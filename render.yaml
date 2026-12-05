@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: reva-furniture-interiors
+    runtime: static
+    buildCommand: npm install && NEXT_OUTPUT=export npm run build
+    staticPublishPath: ./out
+    pullRequestPreviewsEnabled: false
+    headers:
+      - path: /*
+        name: Cache-Control
+        value: public, max-age=0, must-revalidate
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /404.html

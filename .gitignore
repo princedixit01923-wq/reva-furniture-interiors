@@ -1,0 +1,27 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# Next.js build output
+/.next/
+/out/
+
+# Local preview binaries & temp scripts
+cloudflared.exe
+start-tunnel.js
+
+# Netlify / Vercel local state
+/.netlify
+/.vercel
+
+# Debug & logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local env files
+.env*.local
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts

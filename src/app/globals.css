@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,900;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playball&family=Great+Vibes&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-serif: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-script: 'Great Vibes', 'Playball', cursive;
+  --color-sage-primary: #2E6F5E;
+  --color-sage-light: #4D947E;
+  --color-mint-soft: #D5ECDF;
+  --color-champagne-gold: #E9D49B;
+  --color-warm-ivory: #F5F0E4;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+  background-color: #F6FAF7;
+  color: #1F2E28;
+}
+
+body {
+  overflow-x: hidden;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background-color: #2E6F5E;
+  color: #FFFFFF;
+}
+
+/* Custom Light-Green Dual-Tone Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #EBF5EE;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #4D947E;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2E6F5E;
+}
+
+/* Dual-Tone Light Green Surfaces & Accents */
+.gold-gradient-text {
+  background: linear-gradient(135deg, #FFF5D6 0%, #E9D49B 50%, #C7AC6E 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.sage-dual-gradient {
+  background: linear-gradient(135deg, #2E6F5E 0%, #4D947E 55%, #65AB94 100%);
+}
+
+.mint-dual-surface {
+  background: linear-gradient(160deg, #EAF5EE 0%, #D5ECDF 100%);
+}
+
+.gold-border-glow {
+  box-shadow: 0 0 20px -5px rgba(233, 212, 155, 0.35);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
